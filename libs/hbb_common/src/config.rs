@@ -113,7 +113,7 @@ const CHARS: &[char] = &[
     'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
 ];
 
-pub const RENDEZVOUS_SERVERS: &[&str] = &["crownremote.duckdns.org"];
+pub const RENDEZVOUS_SERVERS: &[&str] = &["remote.crownsuite.app"];
 pub const RS_PUB_KEY: &str = "KxD1NbNDylU+15d9DuwBAFaGxZZ+fJU665sEvOzhZ9o=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;

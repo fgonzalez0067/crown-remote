@@ -2,7 +2,9 @@
 # One-time: replace MeshCentral (port 80/443) with nginx serving /opt/crown-web. MeshCentral is stopped and disabled, not deleted.
 set -e
 CERT=/etc/letsencrypt/live/crownremote.duckdns.org
-apt-get install -y nginx >/dev/null
+printf '#!/bin/sh\nexit 101\n' > /usr/sbin/policy-rc.d; chmod +x /usr/sbin/policy-rc.d
+DEBIAN_FRONTEND=noninteractive apt-get install -y nginx >/dev/null
+rm -f /usr/sbin/policy-rc.d
 systemctl stop nginx || true
 cat > /etc/nginx/sites-available/crown <<CONF
 server {

@@ -18,6 +18,7 @@ ol{list-style:none;padding:0;margin:0;counter-reset:s}ol li{counter-increment:s;
 ol li:before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#f6d77c,#c8921a);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
 .tip{background:#fff8e6;border:1px solid #f1d58a;border-radius:12px;padding:12px 14px;font-size:15px;margin-top:8px}
 .btn2{display:inline-block;margin:8px 8px 0 0;padding:10px 14px;border-radius:10px;background:#eef2ff;color:var(--blue);font-weight:600;text-decoration:none;font-size:15px}
+.vid{margin:0 0 22px}.vt{margin:0 0 8px;font-weight:700;color:var(--blue)}video{width:100%;border-radius:12px;background:#0e1630;display:block}
 .big{font-size:15px;color:var(--mut)}footer{text-align:center;color:var(--mut);font-size:13px;margin:20px 0}
 [data-os]{display:none}body.win [data-os~=win],body.mac [data-os~=mac]{display:block}
 [data-l=en]{display:none}body.en [data-l=en]{display:revert}body.en [data-l=es]{display:none}
@@ -34,6 +35,8 @@ ol li:before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;hei
 </div>
 
 <div class="card" data-os="win">
+ <div class="vid" data-l="es"><p class="vt">▶ Mira el video (1 minuto)</p><video controls playsinline preload="none" poster="/videos/CrownRemote-Windows-es.jpg" src="/videos/CrownRemote-Windows-es.mp4"></video></div>
+ <div class="vid" data-l="en"><p class="vt">▶ Watch the video (1 minute)</p><video controls playsinline preload="none" poster="/videos/CrownRemote-Windows-en.jpg" src="/videos/CrownRemote-Windows-en.mp4"></video></div>
  <ol>
   <li><span data-l="es">Abre el archivo que descargaste (<b>CrownRemote-Windows.exe</b>).</span><span data-l="en">Open the file you downloaded (<b>CrownRemote-Windows.exe</b>).</span>
    <div class="tip"><span data-l="es">Si sale <b>"Windows protegió su PC"</b>: toca <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.</span><span data-l="en">If you see <b>"Windows protected your PC"</b>: click <b>More info</b>, then <b>Run anyway</b>.</span></div></li>
@@ -43,9 +46,11 @@ ol li:before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;hei
 </div>
 
 <div class="card" data-os="mac">
+ <div class="vid" data-l="es"><p class="vt">▶ Mira el video (1 minuto)</p><video controls playsinline preload="none" poster="/videos/CrownRemote-Mac-es.jpg" src="/videos/CrownRemote-Mac-es.mp4"></video></div>
+ <div class="vid" data-l="en"><p class="vt">▶ Watch the video (1 minute)</p><video controls playsinline preload="none" poster="/videos/CrownRemote-Mac-en.jpg" src="/videos/CrownRemote-Mac-en.mp4"></video></div>
  <ol>
   <li><span data-l="es">Abre el archivo descargado y arrastra <b>CrownRemote</b> a la carpeta <b>Aplicaciones</b>.</span><span data-l="en">Open the downloaded file and drag <b>CrownRemote</b> into <b>Applications</b>.</span></li>
-  <li><span data-l="es">Abre CrownRemote desde Aplicaciones. Si dice que <b>no se puede abrir</b>, toca <b>Listo</b> y luego este botón. Baja hasta el final y toca <b>Abrir de todas formas</b>.</span><span data-l="en">Open CrownRemote from Applications. If it says it <b>can't be opened</b>, click <b>Done</b>, then this button. Scroll down and click <b>Open Anyway</b>.</span>
+  <li><span data-l="es">Abre CrownRemote desde Aplicaciones. Si dice que <b>no se puede abrir</b>, toca <b>Listo</b> y luego este botón. Baja hasta el final y toca <b>Abrir igualmente</b>.</span><span data-l="en">Open CrownRemote from Applications. If it says it <b>can't be opened</b>, click <b>Done</b>, then this button. Scroll down and click <b>Open Anyway</b>.</span>
    <div><a class="btn2" href="x-apple.systempreferences:com.apple.preference.security?General"><span data-l="es">Abrir Privacidad y seguridad</span><span data-l="en">Open Privacy &amp; Security</span></a></div></li>
   <li><span data-l="es">Activa <b>CrownRemote</b> en estos dos permisos. Después cierra y vuelve a abrir CrownRemote.</span><span data-l="en">Turn on <b>CrownRemote</b> in these two permissions. Then quit and reopen CrownRemote.</span>
    <div><a class="btn2" href="x-apple.systempreferences:com.apple.preference.security?Privacy_ScreenCapture"><span data-l="es">Grabación de pantalla</span><span data-l="en">Screen Recording</span></a>
